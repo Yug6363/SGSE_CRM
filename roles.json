@@ -1,0 +1,79 @@
+[
+  {
+    "department": "Admin",
+    "allowedViews": [
+      "dashboard",
+      "tasks",
+      "taskPerformance",
+      "leads",
+      "projects",
+      "support",
+      "dailyAttendance",
+      "manualAttendance",
+      "attendanceReports",
+      "payroll",
+      "leave",
+      "employees"
+    ]
+  },
+  {
+    "department": "Sales",
+    "allowedViews": [
+      "dashboard",
+      "leads",
+      "projects",
+      "dailyAttendance",
+      "leave"
+    ]
+  },
+  {
+    "department": "Fabrication",
+    "allowedViews": [
+      "dashboard",
+      "tasks",
+      "projects",
+      "dailyAttendance"
+    ]
+  },
+  {
+    "department": "Installation",
+    "allowedViews": [
+      "dashboard",
+      "tasks",
+      "projects",
+      "dailyAttendance",
+      "leave"
+    ]
+  },
+  {
+    "department": "MSEB Documentation",
+    "allowedViews": [
+      "dashboard",
+      "tasks",
+      "projects",
+      "dailyAttendance",
+      "leave"
+    ]
+  },
+  {
+    "department": "Net Metering",
+    "allowedViews": [
+      "dashboard",
+      "tasks",
+      "projects",
+      "dailyAttendance",
+      "leave"
+    ]
+  },
+  {
+    "department": "Maintenance",
+    "allowedViews": [
+      "dashboard",
+      "tasks",
+      "projects",
+      "support",
+      "dailyAttendance",
+      "leave"
+    ]
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "email": "admin@smartgrid.com",
+    "password": "Pass@123",
+    "role": "admin"
+  },
+  {
+    "email": "sales@smartgrid.com",
+    "password": "Sales@123",
+    "role": "Sales"
+  },
+  {
+    "email": "fabrication@smartgrid.com",
+    "password": "Fabrication@123",
+    "role": "Fabrication"
+  },
+  {
+    "email": "installation@smartgrid.com",
+    "password": "Installation@123",
+    "role": "Installation"
+  },
+  {
+    "email": "mseb@smartgrid.com",
+    "password": "MSEB@123",
+    "role": "MSEB Documentation"
+  },
+  {
+    "email": "netmetering@smartgrid.com",
+    "password": "NetMetering@123",
+    "role": "Net Metering"
+  },
+  {
+    "email": "maintenance@smartgrid.com",
+    "password": "Maintenance@123",
+    "role": "Maintenance"
+  }
+]
